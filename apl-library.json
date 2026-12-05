@@ -1,0 +1,20 @@
+{
+  "name": "eniris",
+  "package": "eniris",
+  "version": "1.0.0",
+  "title": "مكتبة eniris — مكتبة eniris للغة APL للغة APL",
+  "description": "مكتبة eniris للغة APL. كلمات عربية للغة APL تلف حزمة eniris.",
+  "entry": "eniris_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "eniris"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "eniris"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-eniris"
+}
